@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0704-binary-search) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/1944-number-of-visible-people-in-a-queue) |
 ## Binary Search
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0148-sort-list) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0950-reveal-cards-in-increasing-order) |
 ## Merge Sort
 |  |
 | ------- |
@@ -196,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0682-baseball-game) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## String
 |  |
@@ -221,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0239-sliding-window-maximum) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Sliding Window
 |  |
