@@ -20,16 +20,25 @@ public:
         sort(deck.begin(),deck.end());
 
         vector<int> ans(n);
-        
 
-        for(int i=0;i<n;i++){
+
+        
             for(int i=0;i<n;i++){
                 ans[order[i]]  = deck[i];
 
             }
-        }
+        
 
         return ans;
         
     }
 };
+
+
+
+// Queue mein 0 se n-1 tak indices push karo.
+// Front index ko order mein store karo.
+// Next front index ko back mein bhejo.
+// Queue empty hone tak repeat karo.
+// Deck ko ascending order mein sort karo.
+// Sorted deck ke elements ko order ke according ans mein place karo.
