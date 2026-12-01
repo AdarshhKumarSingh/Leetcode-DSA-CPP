@@ -204,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0020-valid-parentheses) |
+| [0649-dota2-senate](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0649-dota2-senate) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0239-sliding-window-maximum) |
+| [0649-dota2-senate](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0649-dota2-senate) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Sliding Window
@@ -238,4 +240,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0155-min-stack) |
+## Greedy
+|  |
+| ------- |
+| [0649-dota2-senate](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0649-dota2-senate) |
 <!---LeetCode Topics End-->
