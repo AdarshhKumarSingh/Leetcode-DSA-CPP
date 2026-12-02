@@ -30,3 +30,15 @@ public:
 
     }
 };
+
+
+
+
+// 1. Odd length hai toh false return karo.
+// 2. Opening bracket mile toh stack mein push karo.
+// 3. Closing bracket mile:
+//    - Stack empty hai toh false.
+//    - Top matching hai toh pop karo.
+//    - Match nahi hai toh false.
+// 4. End mein stack empty hai toh true, otherwise false.
+// Main Idea: Opening brackets push karo, closing brackets par matching check karke pop karo.
