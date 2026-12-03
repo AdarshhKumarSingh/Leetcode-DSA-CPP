@@ -27,11 +27,12 @@ public:
                 dq.pop_back();
             }
 
-            dq.push_back(i);
-
+        
         while(dq.size()>0 and dq.front() < j ){
             dq.pop_front();
         }
+        dq.push_back(i);
+
         ans[j] = arr[dq.front()];
         }
         return ans;
@@ -41,7 +42,14 @@ public:
 
 
 
-
+// First k elements ke liye deque banao.
+// Deque ko decreasing order mein maintain karo.
+// Agar current element deque ke back wale element se bada hai, toh back se pop karo.
+// dq.front() maximum element ka index store karta hai.
+// First window ka maximum ans[0] mein store karo.
+// Next window ke liye:- New element ko deque mein insert karo.
+// - Window ke bahar ke indices ko front se remove karo.
+// - Front element ka value answer mein store karo.
 
 
 
