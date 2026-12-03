@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0155-min-stack) |
+| [0225-implement-stack-using-queues](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0225-implement-stack-using-queues) |
 | [0234-palindrome-linked-list](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0234-palindrome-linked-list) |
 | [0503-next-greater-element-ii](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0682-baseball-game) |
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0225-implement-stack-using-queues) |
 | [0239-sliding-window-maximum](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0239-sliding-window-maximum) |
 | [0649-dota2-senate](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0649-dota2-senate) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0950-reveal-cards-in-increasing-order) |
@@ -241,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0155-min-stack) |
+| [0225-implement-stack-using-queues](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0225-implement-stack-using-queues) |
 ## Greedy
 |  |
 | ------- |
