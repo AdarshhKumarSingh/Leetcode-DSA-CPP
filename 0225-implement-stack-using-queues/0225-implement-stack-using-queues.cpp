@@ -1,18 +1,34 @@
 class MyStack {
 public:
     queue<int>q;
+    queue<int>q1;
     MyStack() {
         
     }
     
     void push(int x) {
-        int n = q.size();
+        // Using 1 Queue 
+        // int n = q.size();
 
+        // q.push(x);
+
+        // while(n--){
+        //     q.push(q.front());
+        //     q.pop();
+        // }
+
+
+        // Using 2 queue
+
+        while(!q.empty()){
+            q1.push(q.front());
+            q.pop();
+        }
         q.push(x);
 
-        while(n--){
-            q.push(q.front());
-            q.pop();
+        while(!q1.empty()){
+            q.push(q1.front());
+            q1.pop();
         }
     }
     
