@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0876-middle-of-the-linked-list](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [3884-first-matching-character-from-both-ends](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/3884-first-matching-character-from-both-ends) |
 ## Newton's Method
 |  |
 | ------- |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0020-valid-parentheses) |
 | [0649-dota2-senate](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/0649-dota2-senate) |
+| [3884-first-matching-character-from-both-ends](https://github.com/AdarshhKumarSingh/Leetcode-DSA-CPP/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bracket Sequences
 |  |
 | ------- |
