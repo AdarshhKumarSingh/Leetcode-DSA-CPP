@@ -44,7 +44,9 @@ bool isSameTree(TreeNode* p,TreeNode* q){
     bool isSymmetric(TreeNode* root) {
         invert(root->left);
         
-        return isSameTree(root->left,root->right);
+        bool ans =  isSameTree(root->left,root->right);
+        invert(root->left);
+        return ans;
         
     }
 };
