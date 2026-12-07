@@ -9,17 +9,45 @@
  *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
  * };
  */
+
+// Method 1
+
+// class Solution {
+// public:
+//     TreeNode* invertTree(TreeNode* root) {
+//         if(root==NULL)return NULL;
+
+//         TreeNode* temp = root->left;
+//         root->left = root->right;
+//         root->right = temp;
+//         invertTree(root->left);
+//         invertTree(root->right);
+        
+//         return root;
+//     }
+// };
+
+
+
+
+
+
+
+// Method  2
+
+
+
 class Solution {
 public:
-    TreeNode* invertTree(TreeNode* root) {
-        if(root==NULL)return NULL;
-
-        TreeNode* temp = root->left;
-        root->left = root->right;
-        root->right = temp;
-        invertTree(root->left);
-        invertTree(root->right);
+    TreeNode* invertTree(TreeNode* root){
+        if(root==NULL){
+            return NULL;
+        }
         
+        TreeNode* temp =  root->left;
+        root->left = invertTree(root->right);
+        root->right  = invertTree(temp);
         return root;
+
     }
 };
