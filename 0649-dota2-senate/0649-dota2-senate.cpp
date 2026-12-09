@@ -1,10 +1,11 @@
 class Solution {
 public:
     string predictPartyVictory(string arr) {
-        int n  = arr.size();
-        
-        queue<int> r;
-        queue<int> d;
+        int n = arr.size();
+
+        queue<int>d;
+        queue<int>r;
+
 
         for(int i=0;i<n;i++){
             if(arr[i]=='R'){
@@ -17,27 +18,26 @@ public:
         int idx = n;
 
         while(r.size()>0 and d.size()>0){
-            if(r.front()>d.front()){
+            if(r.front()<d.front()){
+                d.pop();
                 r.pop();
-                d.push(idx++);
-                d.pop();
-            }else{
-                d.pop();
                 r.push(idx++);
+            }else if(d.front()<r.front()){
                 r.pop();
+                d.pop();
+                d.push(idx++);
             }
         }
 
-
-        if(r.size() != 0) {
+        if(r.size()>0){
             return "Radiant";
-        }
-        else {
+        }else{
             return "Dire";
         }
-        
     }
 };
+
+
 
 
 
